@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Load Shedding Predictor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Smart Load Shedding Predictor</h1>
+    <p>Predict electricity outage probability in your area</p>
+
+    <label>Area</label>
+    <select id="area">
+      <option>Mirpur</option>
+      <option>Dhanmondi</option>
+      <option>Gazipur</option>
+      <option>Uttara</option>
+      <option>Mohammadpur</option>
+    </select>
+
+    <label>Day</label>
+    <select id="day">
+      <option>Mon</option>
+      <option>Tue</option>
+      <option>Wed</option>
+      <option>Thu</option>
+      <option>Fri</option>
+      <option>Sat</option>
+      <option>Sun</option>
+    </select>
+
+    <label>Hour</label>
+    <input type="number" id="hour" min="0" max="23" value="20">
+
+    <label>Temperature</label>
+    <input type="number" id="temperature" value="35">
+
+    <label>Demand MW</label>
+    <input type="number" id="demand" value="15000">
+
+    <label>Generation MW</label>
+    <input type="number" id="generation" value="13500">
+
+    <label>Previous Outage</label>
+    <select id="previous_outage">
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select>
+
+    <button onclick="predict()">Predict</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
